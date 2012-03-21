@@ -23,5 +23,6 @@ The Ruby documentation is for the iron_worker gem.
 If you want to write your own IronWorker client or get deeper into the details, here's the [IronWorker API docs](http://dev.iron.io/worker/reference/api/). 
 
 ## Support
-[Support Site](http://support.iron.io)
-[Discussion Group / Mailing List](https://groups.google.com/a/iron.io/group/ironworker/topics) - NEW!
+
+* [Support Site](http://support.iron.io)
+* [Discussion Group / Mailing List](https://groups.google.com/a/iron.io/group/ironworker/topics) - NEW!
