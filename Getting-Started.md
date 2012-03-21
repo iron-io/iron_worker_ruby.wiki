@@ -1,4 +1,6 @@
-# Get a Free Iron.io Account
+# Getting Started
+
+## Get a Free Iron.io Account
 
 To start using Iron.io services, you need to sign up at Iron.io and get an OAuth2 token:
 
@@ -7,7 +9,7 @@ To start using Iron.io services, you need to sign up at Iron.io and get an OAuth
 
 Now you're ready to start using IronWorker (and IronMQ).
 
-# Quick Start Tutorials
+## Quick Start Tutorials
 
 Here are some tutorials for getting up and running in minutes on IronWorker:
 
@@ -15,5 +17,3 @@ Here are some tutorials for getting up and running in minutes on IronWorker:
 * [[IronWorker on Rails]]
 * [[IronWorker on Heroku]]
 * [IronWorker Examples](https://github.com/iron-io/iron_worker_examples/tree/master/ruby) (on Github) 
-
-If you want to write your own IronWorker client or get deeper into the details, here's the [IronWorker API docs](http://dev.iron.io/worker/reference/api/). 
