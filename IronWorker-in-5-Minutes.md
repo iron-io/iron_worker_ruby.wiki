@@ -1,6 +1,6 @@
 ## Step 1: Sign Up for a Free IronWorker Account
 
-* Sign up at www.iron.io. You get 5 hours of compute time per month free!
+* Sign up at [www.iron.io](http://www.iron.io). You get 5 hours of compute time per month free!
 
 ## Step 2: Create a Project
 
