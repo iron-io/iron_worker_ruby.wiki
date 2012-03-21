@@ -1,6 +1,6 @@
 The Ruby documentation is for the iron_worker gem.
 
-# The Basics
+## The Basics
 
 * [[Getting Started]] - if you're new to IronWorker.
 * [[Configuration]]
@@ -9,7 +9,7 @@ The Ruby documentation is for the iron_worker gem.
 * [[Check Task Status]]
 * [[Retrieve Task Log]]
 
-# And the Rest
+## And the Rest
 
 * [[Merging]] - how to merge other code, gems, files, etc into your worker
 * [[Databases]] - how to connect to your database
@@ -17,3 +17,11 @@ The Ruby documentation is for the iron_worker gem.
 * [[Helper Functions]]
 * [[Local Disk Storage]]
 * [[Example Workers]]
+
+## Advanced
+
+If you want to write your own IronWorker client or get deeper into the details, here's the [IronWorker API docs](http://dev.iron.io/worker/reference/api/). 
+
+## Support
+[Support Site](http://support.iron.io)
+[Discussion Group / Mailing List](https://groups.google.com/a/iron.io/group/ironworker/topics) - NEW!
