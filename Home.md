@@ -1,6 +1,6 @@
 The Ruby documentation is for the iron_worker gem which is hosted here: 
 
-    [IronWorker Ruby gem](https://github.com/iron-io/iron_worker_ruby/wiki)
+[IronWorker Ruby gem](https://github.com/iron-io/iron_worker_ruby)
 
 See the Getting Started sections if you're new to IronWorker.
 
