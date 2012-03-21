@@ -1,7 +1,19 @@
-The Ruby documentation is for the iron_worker gem which is hosted here: 
+The Ruby documentation is for the iron_worker gem.
 
-[IronWorker Ruby gem](https://github.com/iron-io/iron_worker_ruby)
+# The Basics
 
-See the Getting Started sections if you're new to IronWorker.
+* [[Getting Started]] - if you're new to IronWorker.
+* [[Configuration]]
+* [[Queue Tasks]]
+* [[Schedule Tasks]]
+* [[Check Task Status]]
+* [[Retrieve Task Log]]
 
-Be sure to check out the configuration and merging sections to get a little more advanced.
+# And the Rest
+
+* [[Merging]] - how to merge other code, gems, files, etc into your worker
+* [[Databases]] - how to connect to your database
+* [[Setting Progress of Running Task]]
+* [[Helper Functions]]
+* [[Local Disk Storage]]
+* [[Example Workers]]
