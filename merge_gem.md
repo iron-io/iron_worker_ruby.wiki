@@ -1,4 +1,4 @@
-Workers run in a Ruby environment in the cloud. A limited number of gems are included as part of the native environment. See Supported Gems for the list.
+Workers run in a Ruby environment in the cloud. A limited number of gems are included as part of the native environment. See [[System Gems]] for the list.
 
 You can merge gems (and specific gem versions) with your worker by using the `merge_gem` command.
 
