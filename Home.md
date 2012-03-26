@@ -16,7 +16,10 @@ The Ruby documentation is for the iron_worker gem.
 * [[Setting Progress of Running Task]]
 * [[Helper Functions]]
 * [[Local Disk Storage]]
-* [[Example Workers]]
+
+## Examples
+
+Check out our [examples repository on github](https://github.com/iron-io/iron_worker_examples) that has a bunch of examples to get you started.
 
 ## Advanced
 
