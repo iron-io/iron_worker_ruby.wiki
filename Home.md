@@ -1,4 +1,4 @@
-## This gem has been DEPRECATED.
+THIS GEM has been DEPRECATED.
 
 PLEASE use (https://github.com/iron-io/iron_worker_ruby_ng)[http://www.iron.io]
 
