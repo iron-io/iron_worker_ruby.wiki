@@ -1,3 +1,11 @@
+## This gem has been DEPRECATED.
+
+PLEASE use (https://github.com/iron-io/iron_worker_ruby_ng)[http://www.iron.io]
+
+Please refer to the (Dev Center)[https://dev.iron.io] for information on the system environment, API reference materials, and client libraries.
+
+-----------------------------------------------------------------------
+
 The Ruby documentation is for the iron_worker gem.
 
 ## The Basics
