@@ -1,4 +1,5 @@
-THIS gem has been DEPRECATED (as of Sept 2012).
+THIS gem has been DEPRECATED.
+(As of Sept 2012)
 
 PLEASE use [https://github.com/iron-io/iron_worker_ruby_ng](http://www.iron.io)
 
