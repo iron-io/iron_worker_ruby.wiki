@@ -1,8 +1,8 @@
 THIS gem has been DEPRECATED (as of Sept 2012).
 
-PLEASE use (https://github.com/iron-io/iron_worker_ruby_ng)[http://www.iron.io]
+PLEASE use [https://github.com/iron-io/iron_worker_ruby_ng](http://www.iron.io)
 
-Please refer to the (Dev Center)[https://dev.iron.io] for information on the system environment, API reference materials, and client libraries.
+Refer to the [Dev Center](https://dev.iron.io) for information on the system environment, API reference materials, and client libraries.
 
 -----------------------------------------------------------------------
 
