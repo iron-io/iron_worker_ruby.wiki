@@ -1,3 +1,6 @@
+# This is extremely outdated. For an up-to-date tutorial, see the following:
+https://devcenter.heroku.com/articles/iron_worker
+
 Here's a simple example of how to create and run workers in Ruby on Rails.
 
 If you haven't already, please start with our [[IronWorker in 5 minutes]] article. 
