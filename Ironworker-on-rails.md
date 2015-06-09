@@ -10,9 +10,9 @@ IronWorker uses Ruby 1.9 or above and so if you're still on Ruby 1.8.7, you'll n
 
 ## Configure IronWorker Gem
 
-### Rails 3
+### Rails 3 anh Rails 4 >
 
-For Rails 3.X, add the following to your Gemfile:
+For Rails 3.X and 4.X, add the following to your Gemfile:
 
     gem 'iron_worker'
 
